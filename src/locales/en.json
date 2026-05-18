@@ -1,0 +1,31 @@
+﻿{
+  "navigation": {
+    "home": "Home",
+    "pipeline-analytics": "Pipeline Analytics"
+  },
+  "toolbar": {
+    "title": "Merck Clinical Development Programs Platform"
+  },
+  "home": {
+    "title": "Home",
+    "content": "We believe research is the will to conquer the impossible and that science will lead the way.",
+    "table-title": "Our Pipelines"
+  },
+  "table": {
+    "molecule-name": "Molecule Name",
+    "therapeutic-area": "Therapeutic Area",
+    "potential-indications": "Potential Indications",
+    "phase": "Phase",
+    "modality": "Modality"
+  },
+  "analytics": {
+    "title": "Pipeline Analytics",
+    "research-per-phase": "Research per Phase",
+    "research-per-modality": "Research per Modality"
+  },
+  "page-not-found": {
+    "title": "Page Not Found",
+    "content": "The path {unavailable-route} is not available.",
+    "go-home": "Go Home"
+  }
+}

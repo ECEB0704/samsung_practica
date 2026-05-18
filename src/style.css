@@ -1,0 +1,14 @@
+/* src/style.css */
+html, body, #app {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--surface-ground);
+  font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+}
+
+/* Opcional: Color corporativo de Merck para el Toolbar */
+.bg-primary {
+  background-color: #00857C !important;
+}

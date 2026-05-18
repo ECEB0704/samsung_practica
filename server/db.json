@@ -1,0 +1,88 @@
+﻿{
+  "phases": [
+    {
+      "id": 1,
+      "name": "Phase I",
+      "description": "First time in humans. Focus on safety and dosage."
+    },
+    {
+      "id": 2,
+      "name": "Phase II",
+      "description": "Focus on efficacy and side effects."
+    },
+    {
+      "id": 3,
+      "name": "Phase III",
+      "description": "Large-scale testing for efficacy and monitoring of adverse reactions."
+    },
+    {
+      "id": 4,
+      "name": "Phase IV",
+      "description": "Post-marketing surveillance."
+    }
+  ],
+  "therapeutic-areas": [
+    { "id": 1, "name": "Oncology" },
+    { "id": 2, "name": "Vaccines" },
+    { "id": 3, "name": "Infectious Diseases" },
+    { "id": 4, "name": "Cardiometabolic" }
+  ],
+  "modalities": [
+    { "id": 1, "name": "Small Molecule" },
+    { "id": 2, "name": "Monoclonal Antibody" },
+    { "id": 3, "name": "mRNA" },
+    { "id": 4, "name": "Viral Vector" }
+  ],
+  "research-programs": [
+    {
+      "id": 1,
+      "moleculeName": "Pembrolizumab (Keytruda)",
+      "therapeuticAreaId": 1,
+      "potentialIndications": "Melanoma, NSCLC, Head and Neck Cancer",
+      "phaseId": 4,
+      "modalityId": 2,
+      "createdAt": "2020-05-10T10:00:00Z",
+      "updatedAt": "2023-01-15T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "moleculeName": "V116 (Pneumococcal Vaccine)",
+      "therapeuticAreaId": 2,
+      "potentialIndications": "Pneumococcal Disease Prevention",
+      "phaseId": 3,
+      "modalityId": 4,
+      "createdAt": "2021-08-20T09:15:00Z",
+      "updatedAt": "2023-11-01T11:45:00Z"
+    },
+    {
+      "id": 3,
+      "moleculeName": "Islatravir",
+      "therapeuticAreaId": 3,
+      "potentialIndications": "HIV-1 Infection",
+      "phaseId": 2,
+      "modalityId": 1,
+      "createdAt": "2022-02-14T08:20:00Z",
+      "updatedAt": "2023-10-05T16:10:00Z"
+    },
+    {
+      "id": 4,
+      "moleculeName": "MK-0616",
+      "therapeuticAreaId": 4,
+      "potentialIndications": "Hypercholesterolemia",
+      "phaseId": 2,
+      "modalityId": 1,
+      "createdAt": "2022-11-30T13:00:00Z",
+      "updatedAt": "2023-12-10T10:05:00Z"
+    },
+    {
+      "id": 5,
+      "moleculeName": "MK-3475A",
+      "therapeuticAreaId": 1,
+      "potentialIndications": "Solid Tumors",
+      "phaseId": 3,
+      "modalityId": 2,
+      "createdAt": "2023-03-25T15:45:00Z",
+      "updatedAt": "2024-01-20T09:30:00Z"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+﻿{
+  "/api/v1/*": "/$1",
+  "/phases": "/phases",
+  "/therapeutic-areas": "/therapeutic-areas",
+  "/modalities": "/modalities",
+  "/research-programs": "/research-programs"
+}

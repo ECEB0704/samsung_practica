@@ -1,0 +1,31 @@
+﻿{
+  "navigation": {
+    "home": "Inicio",
+    "pipeline-analytics": "Analíticas del Pipeline"
+  },
+  "toolbar": {
+    "title": "Plataforma de Programas de Desarrollo Clínico de Merck"
+  },
+  "home": {
+    "title": "Inicio",
+    "content": "Creemos que la investigación es la voluntad de conquistar lo imposible y que la ciencia marcará el camino.",
+    "table-title": "Nuestros Pipelines"
+  },
+  "table": {
+    "molecule-name": "Nombre de la Molécula",
+    "therapeutic-area": "Área Terapéutica",
+    "potential-indications": "Indicaciones Potenciales",
+    "phase": "Fase",
+    "modality": "Modalidad"
+  },
+  "analytics": {
+    "title": "Analíticas del Pipeline",
+    "research-per-phase": "Investigación por Fase",
+    "research-per-modality": "Investigación por Modalidad"
+  },
+  "page-not-found": {
+    "title": "Página No Encontrada",
+    "content": "La ruta {unavailable-route} no está disponible.",
+    "go-home": "Ir al Inicio"
+  }
+}
